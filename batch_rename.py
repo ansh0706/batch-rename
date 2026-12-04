@@ -5,7 +5,6 @@ import sys
 
 FMT_PAT = re.compile(r"^([A-Za-z0-9_-]+?)(\d+)(\.[A-Za-z0-9]+)?$")  # Compila o padrão regex uma única vez
 
-
 def parse_fmt(fmt):
     match = FMT_PAT.match(fmt.strip())            
     if not match:                                 
@@ -128,7 +127,6 @@ def main():
         limit=limit,
         backup=backup,
     )
-
 
 if __name__ == "__main__":                       
     main()
