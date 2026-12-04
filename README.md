@@ -1,6 +1,6 @@
 # batch-rename
 
-Ferramenta de linha de comando em Python para renomear arquivos em lote usando padrões numerados.
+Ferramenta de linha de comando em Python para renomear arquivos em lote usando padrões numerados e backup.
 
 Funciona em Linux, macOS e Windows.
 
